@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen Vale Courier — a dawn-valley flight game</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <div id="sky"></div>
+  <canvas id="gl" width="1280" height="720"></canvas>
+  <canvas id="hud" width="1280" height="720"></canvas>
+  <section id="briefing">
+    <h1>LUMEN VALE COURIER</h1>
+    <p class="tag">One dawn sortie: thread the ring, drop the cargo, skim the low gate, land her home.</p>
+    <div class="cols">
+      <div><h2>FLY</h2><p>W/S or ↑/↓ pitch &nbsp;·&nbsp; A/D or ←/→ bank<br>Mouse steers too — move to turn &amp; climb</p></div>
+      <div><h2>POWER</h2><p>R/F throttle &nbsp;·&nbsp; Shift boost<br>Space air-brake &nbsp;·&nbsp; G landing gear</p></div>
+      <div><h2>SORTIE</h2><p>B drop cargo &nbsp;·&nbsp; C cockpit/chase<br>P pause &nbsp;·&nbsp; M mute &nbsp;·&nbsp; Enter fly</p></div>
+    </div>
+    <p class="warn">Mind the stall horn, the crosswind and your fuel. A bent aeroplane still counts — a crashed one does not.</p>
+    <button id="fly" type="button">▶ &nbsp;TAKE OFF</button>
+  </section>
+</main>
+<script type="module" src="src/main-game.js"></script>
+</body>
+</html>
